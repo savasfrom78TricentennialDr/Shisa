@@ -1,0 +1,58 @@
+{
+    "images": [
+        {
+            "imgPath": "img/Chiikawa/all.jpg",
+            "imgLocation": "Chiikawa",
+            "description": "All characters",
+            "date": "01/01/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/Chiikawa.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Chiikawa",
+            "date": "01/02/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/Hachiware.png",
+            "imgLocation": "Chiikawa",
+            "description": "Hachiware",
+            "date": "01/03/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/kurimanju.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Kurimanju",
+            "date": "01/04/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/lion.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Shisa",
+            "date": "01/05/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/momonga.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Momonga",
+            "date": "01/06/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/rakko.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Rakko",
+            "date": "01/07/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/Sunfish.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Sunfish",
+            "date": "01/08/2025"
+        },
+        {
+            "imgPath": "img/Chiikawa/usagi.webp",
+            "imgLocation": "Chiikawa",
+            "description": "Usagi",
+            "date": "01/09/2025"
+        }
+  ]
+}
